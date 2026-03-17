@@ -1,0 +1,393 @@
+<!-- Assignment 01 - Wandering and Sensing -->
+<!-- Allyson Lee -->
+
+<!-- Written in HTML (HyperText Markup Language) and CSS (Cascading Style Sheets) code language -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Assignment 01 - Wandering and Sensing</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js"></script>
+
+    <style>
+      @keyframes appear0 {
+        0% {
+          opacity: 0;
+        }
+        50% {
+          opacity: 0.5;
+        }
+        100% {
+          opacity: 1;
+        }
+      }
+
+      .title {
+        animation: appear0 1s linear;
+
+        color: #000000;
+        background-color: white;
+        font-family: Helvetica;
+        font-size: 50px;
+
+        text-align: center;
+
+        margin-top: 150px;
+        margin-bottom: -10px;
+      }
+
+      .info {
+        animation: appear0 1s linear;
+
+        text-align: center;
+        margin-bottom: 100px;
+      }
+
+      @keyframes float {
+        0% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-20px);
+        }
+        100% {
+          transform: translateY(0px);
+        }
+      }
+
+      .directions {
+        animation: float 3s ease-in-out infinite;
+
+        text-align: center;
+        font-family: Helvetica;
+      }
+
+      .arrows {
+        animation: float 3s ease-in-out infinite;
+        text-align: center;
+        margin-bottom: 1000px;
+      }
+      .space {
+        transform: translateY(300px);
+      }
+
+      p {
+        margin-bottom: 400px;
+      }
+
+      @keyframes appear {
+        from {
+          opacity: 0;
+          scale: 0.5;
+        }
+        to {
+          opacity: 1;
+          scale: 1;
+        }
+      }
+      .text {
+        animation: appear linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 50%;
+
+        margin-left: 500px;
+        margin-right: 50px;
+      }
+
+      .header {
+        font-size: xx-large;
+
+        text-align-last: center;
+        margin-bottom: px;
+      }
+
+      .subtext {
+        font-family: Helvetica;
+        font-weight: 300;
+
+        margin-left: 500px;
+        margin-right: 500px;
+        margin-bottom: 100px;
+      }
+
+      .down {
+        font-family: Helvetica;
+        font-weight: 400;
+
+        text-align: center;
+
+        margin-top: -15px;
+      }
+
+      div.gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        margin-left: 500px;
+      }
+      div.gallery-item {
+        margin: 20px;
+        width: 400px;
+      }
+      div.gallery-item img {
+        width: 100%;
+        height: auto;
+      }
+      div.gallery-item div.desc {
+        font-family: Helvetica;
+        text-align: center;
+      }
+
+      h4 {
+        font-family: Helvetica;
+        font-weight: normal;
+        font-size: larger;
+        text-align-last: left;
+      }
+      h5 {
+        font-family: Helvetica;
+        font-weight: 300;
+        font-size: small;
+      }
+      h2 {
+        font-family: Helvetica;
+        font-size: xx-large;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1 class="title">Observation Exercise<br />Wandering and Sensing</h1>
+    <h5 class="info">Allyson Lee | 02/17/2026</h5>
+    <h3 class="directions">
+      Scroll to view Ally's thoughts while she wandered and sensed!
+    </h3>
+    <h3 class="arrows">↓↓</h3>
+
+    <div class="space"><br /></div>
+
+    <div class="view">
+      <div class="text">
+        <h4 div="vehicles">The distant rumble of tires.</h4>
+      </div>
+      <div class="text"><h4 div="cold">So cold.</h4></div>
+      <div class="text"><h4 div="volume">It's so loud.</h4></div>
+      <p><br /></p>
+      <div class="text">
+        <h4 div="water">
+          There's ripples of water lapping at the stone walls.
+        </h4>
+      </div>
+      <div class="text"><h4 div="ripples">Oh, it's from the ducks!</h4></div>
+      <div class="text"><h4 div="whoops">Oops, I scared them away.</h4></div>
+      <div class="text">
+        <h4 div="ducks">Wings flapping, feathers flying...</h4>
+      </div>
+      <p><br /></p>
+      <div class="text"><h4 div="cold1">It's so cold.</h4></div>
+      <div class="text">
+        <h4 div="bench">Even this bench is freezing. And damp, too.</h4>
+      </div>
+      <p><br /></p>
+      <div class="text"><h4 div="runner">Huh?</h4></div>
+      <div class="text">
+        <h4 div="movement">
+          Emerging footsteps from behind me move from my right ear to the left
+          one.
+        </h4>
+      </div>
+      <div class="text">
+        <h4 div="runner">Who is running in this weather??</h4>
+      </div>
+      <p><br /></p>
+      <div class="text"><h4 div="cold2">I'm so col-</h4></div>
+      <div class="text">
+        <h4 div="wind">The whistling of the wind was a warning sign...</h4>
+      </div>
+      <div class="text">
+        <h4 div="cold3">before everything got colder!!!</h4>
+      </div>
+      <div class="text"><h4 div="cold4">It stingsss.</h4></div>
+      <div class="text">
+        <h4 div="cold5">
+          My nose, my ears, and my poor numb fingers trying to write all these
+          observations down.
+        </h4>
+      </div>
+      <div class="text"><h4 div="speed">They're sooo slow,</h4></div>
+      <div class="text">
+        <h4 div="speed1">like the current of the water before me.</h4>
+      </div>
+      <p><br /></p>
+      <div class="text">
+        <h4 div="brightness">
+          Everything here is dull and gray, damp and rough.
+        </h4>
+      </div>
+      <br /><br /><br /><br />
+      <div class="header"><h2 div="location 01">Waterplace Park</h2></div>
+
+      <div class="gallery">
+        <div class="gallery-item">
+          <a target="_blank" href="img_5terre.jpg">
+            <img src="images/img-4532.jpeg" />
+          </a>
+          <div class="desc">02/17/2026</div>
+        </div>
+
+        <div class="gallery-item">
+          <a target="_blank" href="img_forest.jpg">
+            <img src="images/img-2105.jpeg" />
+          </a>
+          <div class="desc">09/02/2025</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="subtext">
+      <h5 div="details"></h5>
+      The distant rumble of tires reaches my ears from the streets that surround
+      me. I can hear the ripples of water—a result of the movement of three
+      ducks—lap at the stone walls that encase the Woonasquatucket (Providence?)
+      River. It somehow reminds me of the time my family rode pedalos around
+      Washington DC's Tidal Basin in 2013. Thirteen years definitely renders
+      such childhood memories rather vague, but the splashing of water against
+      the pedal boat remains clear in my memory.
+      <br /><br />
+      I visited this park with my Orientation group back in September. It was
+      much warmer then, and a lot greener, too. Yet the feelings of excitement
+      and uncertainty from the upcoming semester feels quite familiar even now,
+      with the start of Spring Semester.
+    </div>
+
+    <h3 class="down">v</h3>
+    <h3 class="down">v</h3>
+    <h3 class="down">v</h3>
+    <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+    <div class="view">
+      <div class="text">
+        <h4 div="audience1">Murmurs, whispers, subdued laughs.</h4>
+      </div>
+      <div class="text">
+        <h4 div="movement1">Soft footsteps against the carpet.</h4>
+      </div>
+      <div class="text">
+        <h4 div="movement2">Jackets rustling and pencil cases unzipping.</h4>
+      </div>
+      <div class="text"><h4 div="thought1">Lecture will begin soon.</h4></div>
+      <p><br /></p>
+      <div class="text"><h4 div="temperature1">I'm cold.</h4></div>
+      <div class="text">
+        <h4 div="temperature2">No, I'm unbalanced. And distracted.</h4>
+      </div>
+      <p><br /></p>
+      <div class="text">
+        <h4 div="temperature3">
+          My feet and hands are freezing, while the rest of my body feels warm
+          and cozy.
+        </h4>
+      </div>
+      <div class="text"><h4 div="thought2">(Thank you, dear jacket.)</h4></div>
+      <div class="text">
+        <h4 div="thought3">Maybe I should wear gloves next time?</h4>
+      </div>
+      <div class="text">
+        <h4 div="distraction1">Wait, focus on lecture, not temperature.</h4>
+      </div>
+      <p><br /></p>
+      <div class="text">
+        <h4 div="audience2">
+          The sound around me subtly pierces the drone of the speaker's voice:
+        </h4>
+      </div>
+      <div class="text"><h4 div="sound1">the quiet chatter,</h4></div>
+      <div class="text">
+        <h4 div="sound2">the crinkling of notebook pages,</h4>
+      </div>
+      <div class="text">
+        <h4 div="sound3">the occasional sniffles and coughs.</h4>
+      </div>
+      <p><br /></p>
+      <div class="text"><h4 div="distraction2">Distracted.</h4></div>
+      <p><br /></p>
+      <div class="text"><h4 div="lighting">I like this lighting.</h4></div>
+      <div class="text">
+        <h4 div="brightness">Bright on stage, dim in the audience.</h4>
+      </div>
+      <div class="text">
+        <h4 div="temperature4">Warm on stage, cold in the audience.</h4>
+      </div>
+      <p><br /></p>
+      <div class="text"><h4 div="distraction3">Distracted. Stressed.</h4></div>
+      <br />
+      <div class="text">
+        <h4 div="feelings1">I can't keep up with the notes.</h4>
+      </div>
+      <div class="text"><h4 div="speed1">Too fast.</h4></div>
+      <p><br /></p>
+      <div class="text"><h4 div="feelings2">Calm. Relaxed.</h4></div>
+      <br />
+      <div class="text"><h4 div="feelings3">I've caught up.</h4></div>
+      <div class="text"><h4 div="speed2">So slow.</h4></div>
+      <p><br /></p>
+      <div class="text"><h4 div="distraction4">Focus.</h4></div>
+      <p><br /></p>
+      <div class="text">
+        <h4 div="smell">Stuffy smell of a million scen-</h4>
+      </div>
+      <div class="text"><h4 div="conclusion">Oh, it's over?</h4></div>
+      <div class="text">
+        <h4 div="conclusion">I was just getting comfortable.</h4>
+      </div>
+      <br /><br /><br /><br />
+      <div class="header">
+        <h2 div="location 01">
+          RISD Auditorium | Lecture 02 - Perpetual Rock Art
+        </h2>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery-item">
+          <a target="_blank" href="img_5terre.jpg">
+            <img src="images/img-4535.jpeg" />
+          </a>
+          <div class="desc"></div>
+        </div>
+
+        <div class="gallery-item">
+          <a target="_blank" href="img_forest.jpg">
+            <img src="images/img-4540.jpeg" />
+          </a>
+          <div class="desc"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="subtext">
+      <h5 div="details"></h5>
+      It's time to embrace the loud chatter and stuffy room once more, while
+      sitting in seat that's much too small for any elbow movement. As always,
+      the lighting has remained just as I remember it from Orientation week:
+      blue ambient lighting with warm stage lighting below. I honestly miss the
+      time when I first sat in the auditorium in late August, waiting to be
+      introduced to the community. Besides the lighting, one fact will always
+      stay the same: I'm freezing. Although, compared to the weather outside,
+      perhaps it's much warmer here, indoors.
+      <br /><br />
+      The constant chatter and miscellaneous noises can sometimes be both
+      distracting and annoying during the lecture. Yet, at the same time, it's
+      somewhat comforting—the fact that we're all here, together, sniffling and
+      coughing and scribbling down notes and frantically flipping pages... will
+      I miss these experiences in the future?
+      <br /><br />
+      <h5>
+        P.S. I had plans to include exploring the Athenaeum for the first time
+        as well, but figuring out some code language took up more time than I
+        expected..
+      </h5>
+    </div>
+  </body>
+</html>
